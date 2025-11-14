@@ -1,0 +1,38 @@
+# 1. Tạo .gitignore (nếu chưa có)
+cat > .gitignore << 'EOF'
+# Visual Studio temporary files
+.vs/
+
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code settings
+.vscode/
+
+# Rider settings
+.idea/
+
+# Database files
+*.mdf
+*.ldf
+*.db
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+
+# Logs
+*.log
+
+# Publish folder
+publish/
+EOF
